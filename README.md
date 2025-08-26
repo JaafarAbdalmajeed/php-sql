@@ -45,7 +45,7 @@ return [
     'port' => 3306,
     'database' => 'php_sql_task',
     'username' => 'root',
-    'password' => 'your_password_here',
+    'password' => 'your_password',
     'charset' => 'utf8mb4',
 ];
 ```
@@ -88,18 +88,20 @@ return [
 
 ### Main Report Query
 ```sql
-SELECT 
-    c.id, c.name, c.email,
-    COUNT(CASE WHEN o.order_date >= DATE_SUB(NOW(), INTERVAL 12 MONTH) THEN o.id END) AS orders_count,
-    COALESCE(SUM(CASE WHEN o.order_date >= DATE_SUB(NOW(), INTERVAL 12 MONTH) THEN o.total_amount END), 0) AS total_spent,
-    ROUND(AVG(CASE WHEN o.order_date >= DATE_SUB(NOW(), INTERVAL 12 MONTH) THEN o.total_amount END),2) AS avg_order_value,
-    MAX(o.order_date) AS last_order_date
-FROM customers c
-LEFT JOIN orders o ON c.id = o.customer_id
-WHERE c.name LIKE :search OR c.email LIKE :search
-GROUP BY c.id, c.name, c.email
-ORDER BY $sortCol $dirCol
-LIMIT :limit OFFSET :offset
+            SELECT 
+                c.id,
+                c.name,
+                c.email,
+                COUNT(o.id) AS orders_count,
+                COALESCE(SUM(o.total_amount), 0) AS total_spent,
+                ROUND(AVG(o.total_amount), 2) AS avg_order_value,
+                MAX(o.order_date) AS last_order_date
+            FROM customers c
+            LEFT JOIN orders o ON c.id = o.customer_id
+            WHERE c.name LIKE :search OR c.email LIKE :search
+            GROUP BY c.id, c.name, c.email
+            ORDER BY $sortCol $dirCol
+            LIMIT :limit OFFSET :offset
 ```
 
 ## Project Structure
