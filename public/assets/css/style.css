@@ -1,0 +1,423 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Header */
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* Navigation */
+.navbar {
+    background-color: red;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Search Form */
+.search-form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.form-row {
+    display: flex;
+    gap: 25px;
+    align-items: end;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-control, .form-select {
+    width: 85%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-control:focus, .form-select:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 0 2px rgba(255,0,0,0.25);
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: red;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #cc0000;
+}
+
+.btn-outline-primary {
+    background-color: white;
+    color: red;
+    border: 1px solid red;
+}
+
+.btn-outline-primary:hover {
+    background-color: red;
+    color: white;
+}
+
+.btn-outline-secondary {
+    background-color: white;
+    color: #666;
+    border: 1px solid #666;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #666;
+    color: white;
+}
+
+/* Table */
+.table-container {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid red;
+    font-weight: bold;
+    color: #333;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.table tbody tr:hover {
+    background-color: #ffe6e6;
+}
+
+/* Badges */
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.bg-info {
+    background-color: red;
+    color: white;
+}
+
+.bg-secondary {
+    background-color: #666;
+    color: white;
+}
+
+/* Text Colors */
+.text-success {
+    color: #006400;
+    font-weight: bold;
+}
+
+.text-primary {
+    color: red;
+}
+
+/* Pagination */
+.pagination-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagination {
+    display: inline-flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 5px;
+}
+
+.page-item {
+    margin: 0;
+}
+
+.page-link {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: red;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.page-link:hover {
+    background-color: #ffe6e6;
+}
+
+.page-item.active .page-link {
+    background-color: red;
+    color: white;
+    border-color: red;
+}
+
+/* Orders Page */
+.back-link {
+    margin-bottom: 20px;
+}
+
+.customer-header {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.customer-header h1 {
+    margin: 0 0 10px 0;
+    text-align: left;
+    font-size: 24px;
+}
+
+.customer-header p {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+}
+
+.order-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.order-header {
+    background-color: #ffe6e6;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-header h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.order-header p {
+    margin: 0;
+    color: #666;
+}
+
+.order-items {
+    padding: 20px;
+}
+
+.total-row {
+    background-color: #ffe6e6;
+    font-weight: bold;
+}
+
+.grand-total {
+    background-color: red;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.grand-total h2 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+.grand-total h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Loading Indicator */
+.loading-indicator {
+    text-align: center;
+    padding: 50px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid red;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-indicator p {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+}
+
+/* AJAX Form Enhancements */
+.form-control:focus, .form-select:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 0 2px rgba(255,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+.form-control, .form-select {
+    transition: all 0.3s ease;
+}
+
+/* Table Loading State */
+.table-container.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Smooth Transitions */
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #ffe6e6;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Pagination Enhancements */
+.page-link {
+    transition: all 0.2s ease;
+}
+
+.page-link:hover {
+    background-color: #ffe6e6;
+    transform: translateY(-1px);
+}
+
+/* Search Form Enhancements */
+.search-form {
+    transition: all 0.3s ease;
+}
+
+.search-form.loading {
+    opacity: 0.7;
+}
+
+/* Error States */
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #c62828;
+    margin: 20px 0;
+}
+
+/* Success States */
+.success-message {
+    background-color: #e8f5e8;
+    color: #2e7d32;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #2e7d32;
+    margin: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .form-group {
+        min-width: auto;
+    }
+    
+    .table-responsive {
+        overflow-x: auto;
+    }
+    
+    .table th, .table td {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .loading-indicator {
+        padding: 30px 20px;
+    }
+    
+    .spinner {
+        width: 30px;
+        height: 30px;
+    }
+}
